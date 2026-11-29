@@ -1,24 +1,38 @@
 @extends('landing.layouts.landing')
 
-@section('title', 'Inicio - ViajaMundo')
+@section('title', 'Inicio - Agencia de Viajes')
 
 @section('header')
-    <h1>ViajaMundo</h1>
+    <h1>Agencia de Viajes</h1>
 @endsection
 
 @section('content')
 
-    <h2>Bienvenido a nuestra agencia de viajes</h2>
+    <section class="inicio">
+        <h2>Descubre el mundo con nosotros</h2>
 
-    <p>En ViajaMundo te ayudamos a descubrir
-        nuevos destinos y vivir experiencias únicas.</p>
+        <p>
+            En nuestra agencia de viajes te ayudamos
+            a descubrir nuevos destinos y vivir
+            experiencias inolvidables.
+        </p>
 
-    <p>Ofrecemos viajes a diferentes ciudades
-        con precios accesibles y actividades
-        para disfrutar de tus vacaciones.</p>
+        
+        <img
+            src="{{ asset('images/Portada.jpg') }}"
+            alt="Imagen de portada de ViajaMundo"
+            class="imagen-portada"
+        >
 
-    <div style="text-align: center;">
-        <img src="{{ asset('images/Portada.jpg') }}" alt="Imagen de destinos turísticos" width="600">
-    </div>
+
+        <p>
+            Explora nuestros destinos y encuentra
+            tu próxima aventura.
+        </p>
+
+        <a href="{{ url('/services') }}" class="boton-viajes">
+            Ver nuestros destinos
+        </a>
+    </section>
 
 @endsection

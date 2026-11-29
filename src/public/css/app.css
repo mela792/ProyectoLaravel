@@ -1,0 +1,619 @@
+
+/* =========================================
+   VIAJAMUNDO - ESTILOS GENERALES
+   ========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f8fc;
+    color: #333;
+}
+
+main {
+    min-height: 60vh;
+    padding: 20px;
+}
+
+main > h2,
+main > p {
+    text-align: center;
+}
+
+/* =========================================
+   1. HEADER Y NAVEGACIÓN
+   ========================================= */
+
+header {
+    background-color: #174a75;
+    color: white;
+    padding: 0;
+    text-align: center;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 18px 6%;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 26px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu li {
+    list-style: none;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    color: #a8d8ff;
+}
+
+header h1 {
+    margin: 0;
+    padding: 22px 15px;
+    font-size: 30px;
+    background-color: #206093;
+}
+
+/* =========================================
+   2. PÁGINA DE INICIO
+   ========================================= */
+
+.inicio {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 30px;
+    text-align: center;
+}
+
+.inicio h2 {
+    color: #174a75;
+    font-size: 36px;
+}
+
+.inicio p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 20px 0;
+}
+
+/* Imagen principal */
+.imagen-portada {
+    display: block;
+    width: 100%;
+    max-width: 950px;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 18px;
+    margin: 30px auto;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Botón de destinos */
+.boton-viajes {
+    display: inline-block;
+    background-color: #1976d2;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.boton-viajes:hover {
+    background-color: #12569b;
+    transform: translateY(-3px);
+}
+
+/* =========================================
+   3. PÁGINA DE SERVICIOS
+   ========================================= */
+
+.contenedor-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* Tarjetas de destinos */
+.card {
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s;
+    padding-bottom: 20px;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card h2 {
+    color: #174a75;
+    font-size: 24px;
+    margin: 20px;
+}
+
+.card p {
+    margin: 12px 20px;
+    color: #555;
+    line-height: 1.6;
+}
+
+.card a {
+    display: inline-block;
+    background-color: #1976d2;
+    color: white;
+    padding: 12px 20px;
+    margin: 15px 20px 0;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.card a:hover {
+    background-color: #12569b;
+}
+
+/* =========================================
+   4. PÁGINA DE CONTACTO
+   ========================================= */
+
+.contacto-moderno {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* Introducción */
+.contacto-intro {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.contacto-intro h2 {
+    color: #174a75;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.contacto-intro p {
+    color: #666;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* Columnas */
+.contacto-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+/* Cajas de contenido */
+.contacto-caja {
+    background-color: white;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.contacto-caja h3 {
+    color: #174a75;
+    font-size: 23px;
+    margin-top: 0;
+}
+
+.contacto-caja p {
+    color: #666;
+    line-height: 1.7;
+}
+
+/* Formulario */
+.formulario-moderno {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.formulario-moderno label {
+    font-weight: bold;
+    color: #174a75;
+}
+
+.formulario-moderno input,
+.formulario-moderno select,
+.formulario-moderno textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #d5e0eb;
+    border-radius: 10px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    background-color: #f8fbff;
+    transition: 0.3s;
+}
+
+.formulario-moderno input:focus,
+.formulario-moderno select:focus,
+.formulario-moderno textarea:focus {
+    outline: none;
+    border-color: #1976d2;
+    box-shadow: 0 0 0 3px rgba(25, 118, 210, 0.12);
+}
+
+.formulario-moderno button {
+    background-color: #1976d2;
+    color: white;
+    border: none;
+    padding: 16px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.formulario-moderno button:hover {
+    background-color: #12569b;
+    transform: translateY(-3px);
+}
+
+/* Redes sociales */
+.redes-sociales {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin: 25px 0 35px;
+}
+
+.redes-sociales a {
+    display: block;
+    padding: 15px;
+    background-color: #eef6ff;
+    color: #174a75;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.redes-sociales a:hover {
+    background-color: #1976d2;
+    color: white;
+    transform: translateX(5px);
+}
+
+/* Firma personal */
+.contacto-personal {
+    background-color: #eef6ff;
+    padding: 22px;
+    border-radius: 12px;
+    margin-top: 30px;
+    border-left: 4px solid #1976d2;
+}
+
+.contacto-personal h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+/* Mapa */
+.contacto-mapa {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.contacto-mapa h2 {
+    color: #174a75;
+    font-size: 30px;
+}
+
+.contacto-mapa iframe {
+    width: 100%;
+    height: 350px;
+    border: none;
+    border-radius: 15px;
+    margin-top: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* =========================================
+   5. PÁGINA SOBRE NOSOTROS
+   ========================================= */
+
+.sobre-nosotros {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* Presentación */
+.sobre-intro {
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto 45px;
+}
+
+.sobre-intro h2 {
+    font-size: 36px;
+    color: #174a75;
+}
+
+.sobre-intro p {
+    font-size: 18px;
+    color: #555;
+    line-height: 1.8;
+}
+
+/* Misión */
+.sobre-mision {
+    background: linear-gradient(135deg, #174a75, #1976d2);
+    color: white;
+    padding: 40px;
+    border-radius: 18px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.sobre-mision h2 {
+    font-size: 30px;
+    color: white;
+}
+
+.sobre-mision p {
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* Qué ofrecemos */
+.sobre-titulo {
+    text-align: center;
+    color: #174a75;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.sobre-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.sobre-card {
+    background-color: white;
+    padding: 35px 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.sobre-card:hover {
+    transform: translateY(-8px);
+}
+
+.sobre-card span {
+    font-size: 40px;
+}
+
+.sobre-card h3 {
+    color: #174a75;
+    font-size: 21px;
+}
+
+.sobre-card p {
+    color: #666;
+    line-height: 1.7;
+}
+
+/* Autoría */
+.sobre-autora {
+    background-color: #eef6ff;
+    border-left: 5px solid #1976d2;
+    border-radius: 12px;
+    padding: 30px;
+    margin-top: 50px;
+    text-align: center;
+}
+
+.sobre-autora h2 {
+    color: #174a75;
+}
+
+.sobre-autora p {
+    color: #555;
+    line-height: 1.7;
+}
+
+/* =========================================
+   6. FOOTER
+   ========================================= */
+
+.footer {
+    background-color: #173b60;
+    color: white;
+    padding: 50px 20px 20px;
+    margin-top: 50px;
+    text-align: left;
+}
+
+.footer-contenido {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-columna h3 {
+    color: white;
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+.footer-columna p {
+    color: #d5e6f5;
+    line-height: 1.7;
+}
+
+.footer-columna a {
+    display: block;
+    color: #d5e6f5;
+    text-decoration: none;
+    margin-bottom: 12px;
+}
+
+.footer-columna a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.footer-inferior {
+    max-width: 1200px;
+    margin: 35px auto 0;
+    padding-top: 20px;
+    border-top: 1px solid #57728b;
+    text-align: center;
+}
+
+.footer-inferior p {
+    color: #d5e6f5;
+    font-size: 14px;
+}
+
+/* =========================================
+   7. DISEÑO RESPONSIVE
+   ========================================= */
+
+/* Tablets */
+@media (max-width: 900px) {
+    .contenedor-tarjetas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Móviles y tablets pequeñas */
+@media (max-width: 768px) {
+    .contacto-grid,
+    .sobre-tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+    .contacto-intro h2 {
+        font-size: 27px;
+    }
+
+    .contacto-caja {
+        padding: 22px;
+    }
+
+    .contacto-moderno,
+    .sobre-nosotros {
+        padding: 10px;
+    }
+
+    .sobre-intro h2 {
+        font-size: 28px;
+    }
+
+    .sobre-mision {
+        padding: 25px;
+    }
+}
+
+/* Menú y footer en móviles */
+@media (max-width: 700px) {
+    .navbar {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .menu {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .inicio h2 {
+        font-size: 28px;
+    }
+
+    .imagen-portada {
+        height: 260px;
+    }
+
+    .footer-contenido {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 25px;
+    }
+}
+
+/* Móviles pequeños */
+@media (max-width: 600px) {
+    .contenedor-tarjetas {
+        grid-template-columns: 1fr;
+        padding: 10px;
+    }
+
+    .inicio {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    main {
+        padding: 10px;
+    }
+}

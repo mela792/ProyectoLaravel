@@ -1,6 +1,6 @@
 @extends('landing.layouts.landing')
 
-@section('title', 'Contacto - FPConnect')
+@section('title', 'Contacto - ViajaMundo')
 
 @section('header')
     <h1>Contacto</h1>
@@ -8,30 +8,117 @@
 
 @section('content')
 
-    <h2>Contacta con FPConnect</h2>
+<section class="contacto-moderno">
 
-    <p>Si tienes alguna duda o sugerencia,
-        puedes ponerte en contacto con nosotros.</p>
+    <div class="contacto-intro">
+        <h2>¡Hablemos de tu próximo viaje! ✈️</h2>
+        <p>
+            ¿Tienes alguna pregunta o necesitas ayuda?
+            En ViajaMundo estamos aquí para ayudarte
+            a planificar tu próxima aventura.
+        </p>
+    </div>
 
-    <h3>Formulario de contacto</h3>
+    <div class="contacto-grid">
 
-    <form>
-        <label for="nombre">Nombre:</label>
-        <input type="text" id="nombre" name="nombre">
+        <!-- FORMULARIO -->
+        <div class="contacto-caja">
 
-        <br><br>
+            <h3>Envíanos un mensaje</h3>
+            <p>Completa el formulario y contacta con nosotros.</p>
 
-        <label for="email">Correo electrónico:</label>
-        <input type="email" id="email" name="email">
+            <form class="formulario-moderno">
 
-        <br><br>
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" name="nombre"
+                       placeholder="Tu nombre" required>
 
-        <label for="mensaje">Mensaje:</label>
-        <textarea id="mensaje" name="mensaje"></textarea>
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" name="email"
+                       placeholder="ejemplo@correo.com" required>
 
-        <br><br>
+                <label for="asunto">Asunto</label>
+                <select id="asunto" name="asunto">
+                    <option>Información sobre viajes</option>
+                    <option>Reservas</option>
+                    <option>Precios y ofertas</option>
+                    <option>Otras consultas</option>
+                </select>
 
-        <button type="button">Enviar</button>
-    </form>
+                <label for="mensaje">Tu mensaje</label>
+                <textarea id="mensaje" name="mensaje"
+                          rows="5"
+                          placeholder="Cuéntanos qué necesitas..."
+                          required></textarea>
+
+                <button type="button">
+                    Enviar mensaje ✈
+                </button>
+
+            </form>
+
+        </div>
+
+        <!-- INFORMACIÓN Y REDES SOCIALES -->
+        <div class="contacto-caja">
+
+            <h3>Conecta con nosotros 🌍</h3>
+
+            <p>
+                Síguenos en nuestras redes sociales
+                y descubre nuevos destinos.
+            </p>
+
+            <div class="redes-sociales">
+
+                <a href="https://www.instagram.com/"
+                   target="_blank" rel="noopener noreferrer">
+                    📸 Instagram
+                </a>
+
+                <a href="https://www.facebook.com/"
+                   target="_blank" rel="noopener noreferrer">
+                    🌐 Facebook
+                </a>
+
+                <a href="https://www.tiktok.com/"
+                   target="_blank" rel="noopener noreferrer">
+                    🎵 TikTok
+                </a>
+
+            </div>
+
+            <h3>Información de contacto</h3>
+
+            <p>📍 Valencia, España</p>
+            <p>📧 info@viajamundo.com</p>
+            <p>📞 960 000 000</p>
+
+            <div class="contacto-personal">
+                <h3>ViajaMundo · Yance</h3>
+                <p>
+                    Una agencia de viajes creada
+                    con ilusión para descubrir
+                    nuevos lugares y experiencias.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- MAPA -->
+    <div class="contacto-mapa">
+        <h2>¿Dónde estamos?</h2>
+        <p>Nos encontramos en Valencia, España.</p>
+
+        <iframe
+            src="https://www.google.com/maps?q=Valencia,España&output=embed"
+            title="Ubicación de ViajaMundo en Valencia"
+            loading="lazy">
+        </iframe>
+    </div>
+
+</section>
 
 @endsection

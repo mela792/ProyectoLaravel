@@ -1,46 +1,50 @@
 @extends('landing.layouts.landing')
 
-@section('title', 'Servicios - FPConnect')
+@section('title', 'Servicios - Agencia de Viajes')
 
 @section('header')
-    <h1>Servicios de FPConnect</h1>
+    <h1>Nuestros destinos</h1>
 @endsection
 
 @section('content')
 
-    <h2>¿Qué ofrecemos?</h2>
+    <h2>Descubre nuestros viajes</h2>
 
-    <p>FPConnect ofrece diferentes servicios
-        para ayudar a los estudiantes de
-        Formación Profesional.</p>
+    <p>
+        En nuestra agencia de viajes ofrecemos
+        diferentes destinos para disfrutar de
+        unas vacaciones inolvidables.
+    </p>
 
-    <h2>Nuestros servicios</h2>
+    <div class="contenedor-tarjetas">
 
-    <ul>
-        <li>
-            <h3>Ayuda entre compañeros</h3>
-            <p>Los estudiantes podrán compartir
-                sus dudas de programación y recibir
-                ayuda de otros compañeros.</p>
-        </li>
+        <x-card
+            ciudad="París"
+            imagen="https://images.unsplash.com/photo-1502602898657-3e91760cbb34"
+            precio="650"
+            duracion="5"
+            descripcion="Descubre la Torre Eiffel y los lugares más bonitos de París."
+            enlace="https://www.france.fr/es/"
+        />
 
-        <li>
-            <h3>Compartir apuntes</h3>
-            <p>Podrán compartir apuntes,
-                ejercicios y materiales de estudio.</p>
-        </li>
+        <x-card
+            ciudad="Roma"
+            imagen="https://images.unsplash.com/photo-1552832230-c0197dd311b5"
+            precio="550"
+            duracion="4"
+            descripcion="Visita el Coliseo y disfruta de la historia y gastronomía italiana."
+            enlace="https://www.italia.it/es"
+        />
 
-        <li>
-            <h3>Prácticas en empresas</h3>
-            <p>Información sobre empresas
-                y oportunidades de prácticas.</p>
-        </li>
+        <x-card
+            ciudad="Nueva York"
+            imagen="https://images.unsplash.com/photo-1485871981521-5b1fd3805eee"
+            precio="1200"
+            duracion="7"
+            descripcion="Conoce Times Square, Central Park y los rascacielos de Nueva York."
+            enlace="https://www.nyctourism.com/"
+        />
 
-        <li>
-            <h3>Comunidad estudiantil</h3>
-            <p>Un espacio para compartir
-                experiencias y conocimientos.</p>
-        </li>
-    </ul>
+    </div>
 
 @endsection
