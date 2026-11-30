@@ -29,3 +29,18 @@ Route::get('/eliminar-nota', function () {
 
     return 'No hay notas para eliminar';
 });
+
+Route::get('/crear-empleado', function () {
+    $empleado = new \App\Models\Employee();
+
+    $empleado->emp_id = 1;
+    $empleado->emp_firstname = 'Ana';
+    $empleado->emp_lastname = 'García';
+    $empleado->emp_birth_date = '1998-05-15';
+    $empleado->emp_hire_date = '2024-09-01';
+    $empleado->salary = 1800.50;
+
+    $empleado->save();
+
+    return 'Empleado creado correctamente';
+});
