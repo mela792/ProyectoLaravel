@@ -44,3 +44,9 @@ Route::get('/crear-empleado', function () {
 
     return 'Empleado creado correctamente';
 });
+
+// Rutas para el controlador de usuarios
+Route::get('/usuarios', [\App\Http\Controllers\UserController::class, 'index']);
+
+// Ruta para crear los usuarios de prueba
+Route::get('/crear-usuarios', [\App\Http\Controllers\UserController::class, 'create']);
