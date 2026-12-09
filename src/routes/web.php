@@ -49,4 +49,4 @@ Route::get('/crear-empleado', function () {
 Route::get('/usuarios', [\App\Http\Controllers\UserController::class, 'index']);
 
 // Ruta para crear los usuarios de prueba
-Route::get('/crear-usuarios', [\App\Http\Controllers\UserController::class, 'create']);
+//Route::get('/crear-usuarios', [\App\Http\Controllers\UserController::class, 'create']);
