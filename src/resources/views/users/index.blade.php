@@ -17,7 +17,7 @@
         <ul>
             @foreach ($users as $user)
                 <li>
-                    {{ $user->name }} - {{ $user->email }}
+                    {{ $user->name }} - {{ $user->email }} - CP: {{ $user->zipCode }}
 
                     @switch(true)
                         @case($user->age < 18)

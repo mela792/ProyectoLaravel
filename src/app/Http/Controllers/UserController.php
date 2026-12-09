@@ -10,11 +10,24 @@ class UserController extends Controller
 {
     public function index()
     {
+    
+    $users = User::where('age', '>=', 18)
+             ->orderBy('name', 'asc')
+             ->get();
 
-        $users = User::all();
+        return view('users.index', compact('users'));
+
+    }
+
+    public function filter()
+    {
+        $users = User::where('age', '>=', 18)
+                    ->where('zipCode', '=', 28080)
+                    ->get();
 
         return view('users.index', compact('users'));
     }
+
     public function create()
     {
         // Creamos un usuario utilizando el modelo User
