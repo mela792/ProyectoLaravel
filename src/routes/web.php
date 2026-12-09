@@ -1,6 +1,7 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\RecursoController;
 
 Route::view('/', 'landing.index')->name('index');
 Route::view('/about', 'landing.about')->name('about');
@@ -53,3 +54,9 @@ Route::get('/filter', [\App\Http\Controllers\UserController::class, 'filter']);
 
 // Ruta para crear los usuarios de prueba
 //Route::get('/crear-usuarios', [\App\Http\Controllers\UserController::class, 'create']);
+
+ // Rutas para los recursos
+Route::get('/recursos', [RecursoController::class, 'index'])->name('recursos.index');
+Route::get('/recursos/create/{id}', [RecursoController::class, 'createForUser'])->name('recursos.createForUser');
+
+Route::get('/usersWithResources', [\App\Http\Controllers\UserController::class, 'usersWithResources'])->name('users.withResources');
