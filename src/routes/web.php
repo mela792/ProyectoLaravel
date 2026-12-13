@@ -60,3 +60,19 @@ Route::get('/recursos', [RecursoController::class, 'index'])->name('recursos.ind
 Route::get('/recursos/create/{id}', [RecursoController::class, 'createForUser'])->name('recursos.createForUser');
 
 Route::get('/usersWithResources', [\App\Http\Controllers\UserController::class, 'usersWithResources'])->name('users.withResources');
+
+// Actividad 5: listados de empleados
+
+ // Actividad 5: listados de empleados
+
+Route::get('/employees/by-id', [\App\Http\Controllers\EmployeeController::class, 'byId'])
+    ->name('employees.byId');
+
+Route::get('/employees/by-lastname', [\App\Http\Controllers\EmployeeController::class, 'byLastName'])
+    ->name('employees.byLastName');
+
+Route::get('/employees/filter-letter', [\App\Http\Controllers\EmployeeController::class, 'lastNameStartsWith'])
+    ->name('employees.starts');
+
+Route::get('/employees/filter-year', [\App\Http\Controllers\EmployeeController::class, 'bornIn'])
+    ->name('employees.born');
