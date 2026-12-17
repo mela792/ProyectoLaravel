@@ -100,3 +100,6 @@ Route::delete('/notes/{id}', [\App\Http\Controllers\NoteController::class, 'dest
 // Mostrar los detalles de una nota
 Route::get('/notes/{id}', [\App\Http\Controllers\NoteController::class, 'show'])
     ->name('notes.show');
+// Actividad 6.2 - CRUD de Productos
+Route::resource('products', \App\Http\Controllers\ProductController::class)
+    ->names('product');
